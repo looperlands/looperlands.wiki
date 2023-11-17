@@ -96,9 +96,13 @@ The formula for % chance of activating trait goes as follows:
 
 **A:** Currently it's just for fun but there are plans to add utility in the future, such as quests, consumable (edible) fish and many more.
 
-**Will the fishing rods have traits?**
+**Can you use the tickets from daily Red Packets to reroll a trait?**
 
-**A:** Possibly. The technology is pretty much there, we just want to come up with something fun that doesn't feel forced.
+**A:** Yes!
+
+**Can you use the tickets from daily Red Packets to get fishing rod EXP?**
+
+**A:** Yes, but fishing rods use a different formula for EXP than the weapons do. You will only receive 7500 experience, which should be the equivalent of about 1.5h of fishing (depends on your fishing level of course! The higher your level, the less noticeable the boost will be).
 
 # Creators
 If you are familiar with creating weapons, then fishing rod is pretty much just that! It uses a regular weapon sprite (240px x 432px) with 9 rows: attack, walk, idle **x** right, up, down. The attack animation is a casting animation instead. All 3 sizes: 1/2/3 have to be uploaded.  For more informations check out the weapon making guides.
