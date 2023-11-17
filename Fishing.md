@@ -116,10 +116,6 @@ The formula for % chance of activating trait goes as follows:
 
 **A:** Nope, currently there are no plans for it.
 
-**Does fishing give any in-game benefits or it's just for fun?**
-
-**A:** Currently it's just for fun but there are plans to add utility in the future, such as quests, consumable (edible) fish and many more.
-
 **Can you use the tickets from daily Red Packets to reroll a trait?**
 
 **A:** Yes!
