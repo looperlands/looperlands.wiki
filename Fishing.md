@@ -32,6 +32,25 @@ The first time you use a fishing rod it will be assigned a random trait. There a
 
 3. Lucky: Gives you higher than normal chance for a high rarity fish. On lucky proc the server randomizes 2 fish and gives you the one that's more rare. A lucky fish **is not guaranteed** to be high rarity, it can still be a common!
 
+### Consumable fish + buffs
+Certain EPIC rarity fish will appear in your inventory after you catch them.
+
+![obraz](https://github.com/looperlands/looperlands/assets/37365074/a164c50c-97a0-4987-b431-bbc3f908df7f)
+
+When you click on a consumable fish you will eat it and gain one of the following buffs for 10 minutes:
+
+1. % increased Looper HP
+
+2. % increased Looper weapon damage
+
+3. % increased **Looper** EXP gains
+
+The higher level the fish (lake), the bigger % the bonus will be!
+Certain fish is configured to give a certain type of buff, so for example Paradise Fish will always give more HP, and Bluegill will always give more damage.
+
+**Only one buff may be active at a time!** Consuming another fish when a buff is active will overwrite it with a new one.
+
+**The bonus is lost when you die, refresh the game or teleport to another world via a portal.**
 
 ## Detailed
 ### Basics
@@ -87,6 +106,11 @@ The formula for % chance of activating trait goes as follows:
 
    $UpperHand = 2*(5 + rodLevel)$%
 
+7. Buff values
+   The formula for all buff stats is the same: base 1% + 0.5% per fish level. The amount is capped at 10% (lake level 18), to avoid buffs being way too impactful and turning LooperLands into FishingLands ;)
+
+   $Buff = MIN((1 + fishLevel/2), 10)$%
+
 ## FAQ
 **Does double EXP work on fishing?**
 
@@ -104,6 +128,18 @@ The formula for % chance of activating trait goes as follows:
 
 **A:** Yes, but fishing rods use a different formula for EXP than the weapons do. You will only receive 7500 experience, which should be the equivalent of about 1.5h of fishing (depends on your fishing level of course! The higher your level, the less noticeable the boost will be).
 
+**Does the extra % EXP from a fish buff work on quests?**
+
+**A:** Nope, only monster kills.
+
+**Does the extra % EXP scale with double EXP hours?**
+
+**A:** Yes it does! If you for example have extra 5% EXP from a fish it will multiply up to 10% during double EXP hour (so you will gain 210% overall).
+
+**Do the fish consumable buffs work in PvP?**
+
+**A:** They do.
+
 # Creators
 If you are familiar with creating weapons, then fishing rod is pretty much just that! It uses a regular weapon sprite (240px x 432px) with 9 rows: attack, walk, idle **x** right, up, down. The attack animation is a casting animation instead. All 3 sizes: 1/2/3 have to be uploaded.  For more informations check out the weapon making guides.
 
@@ -115,7 +151,7 @@ What's more interesting, is that the item-... sprites, that we don't generally u
 
 
 # Map makers
-
+## Basics
 There are 3 stages to adding a lake (river, sea etc.) to your map.
 * Creating a lake in tiled
 * Configuring a lake in the code
@@ -161,3 +197,9 @@ The experience and % chance are standardized and depend on lake level and fish r
     ![obraz](https://github.com/looperlands/looperlands/assets/37365074/10841ab2-60ae-4ada-9fa0-299cd7e63ef9)
 
 8. That's it! Make sure you do some testing before pushing the changes!
+
+## Consumable fish
+Only EPIC rarity fish may be configured as consumable. 
+If you want to make your epic fish a consumable, simply add it to one of the ConsumableFish object stat arrays, separated by a comma:
+
+![obraz](https://github.com/looperlands/looperlands/assets/37365074/6474decb-4c03-456c-951b-50613e74b74a)
