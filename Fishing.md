@@ -1,5 +1,6 @@
 # Players
 ## Simple
+### Basics
 1. Fishing requires a fishing rod NFT that appears in the inventory in the Tools section. You cannot attack when you have a fishing rod equipped.
 
      ![obraz](https://github.com/looperlands/looperlands/assets/37365074/c6e7a077-e421-4c38-807e-dfd9910412f1)
@@ -22,7 +23,18 @@
    * Press WASD in the direction of your bobber
 6. The fish escapes if you miss the green area OR 7 seconds pass. If it does escape, you don't get any reward. If you do catch it your fishing rod will gain experience!
 
+### Traits
+The first time you use a fishing rod it will be assigned a random trait. There are currently 3 fishing rod traits available:
+
+1. Upper hand: Gives you a chance that the green area will be 2x bigger, making the fish an easy catch! This is especially useful for high rarity fish (epic, legendary) that move quicker.
+
+2. Double catch: Gives you a chance that the fish you catch will be awarded twice (including the experience, consumable etc.)
+
+3. Lucky: Gives you higher than normal chance for a high rarity fish. On lucky proc the server randomizes 2 fish and gives you the one that's more rare. A lucky fish **is not guaranteed** to be high rarity, it can still be a common!
+
+
 ## Detailed
+### Basics
 1. **Experience** required to level a fishing rod: every next level requires 2 times as much total exp as the last one.
 
    |Level|TOTAL weapon exp|
@@ -64,6 +76,17 @@
 
     $GreenZone = MIN(5+(fishingLevel-lakeLevel), 25)$
 
+6. Traits
+
+    Double catch is an overall stronger effect than the other traits, therefore it has a lower chance to proc.
+The formula for % chance of activating trait goes as follows:
+
+   $DoubleCatch = (5 + rodLevel)$%
+
+   $Lucky = 2*(5 + rodLevel)$%
+
+   $UpperHand = 2*(5 + rodLevel)$%
+
 ## FAQ
 **Does double EXP work on fishing?**
 
@@ -78,7 +101,6 @@
 **A:** Possibly. The technology is pretty much there, we just want to come up with something fun that doesn't feel forced.
 
 # Creators
-**CURRENTLY NFT FISHING RODS CANNOT BE YET UPLOADED BUT IN A NEAR FUTURE THEY SHOULD BECOME AVAILABLE IN THE ADD LOOPER TOOL**  
 If you are familiar with creating weapons, then fishing rod is pretty much just that! It uses a regular weapon sprite (240px x 432px) with 9 rows: attack, walk, idle **x** right, up, down. The attack animation is a casting animation instead. All 3 sizes: 1/2/3 have to be uploaded.  For more informations check out the weapon making guides.
 
 ![1](https://github.com/looperlands/looperlands/assets/37365074/178c18c6-54be-4c1d-bd72-84de29be7561)
