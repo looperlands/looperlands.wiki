@@ -15,20 +15,24 @@
 
 4. From this point on you have to wait a random duration between 6 to 12 seconds. After that delay a fishing bar will appear with a random fish from the given lake.
 
-     ![obraz](https://github.com/looperlands/looperlands/assets/37365074/6364cab9-7346-4b15-bb92-4a70dbd44f33)
+     ![obraz](https://github.com/looperlands/looperlands/assets/37365074/4e82a3aa-247e-4f7d-8462-73a9db4c7572)
 
 5. The fish moves up and down at a constant speed. Your objective is to stop it when its in the green area! To do that you can either:
    * Click anywhere on the fishing bar
    * Click on your bobber on the water
    * Press WASD in the direction of your bobber
+
 6. The fish escapes if you miss the green area OR 7 seconds pass. If it does escape, you don't get any reward. If you do catch it your fishing rod will gain experience!
+
+7. Catching the fish EXACTLY in the middle of the green area awards a bullseye bonus: an extra +50% fishing experience from the caught fish.
 
 ### Traits
 The first time you use a fishing rod it will be assigned a random trait. There are currently 3 fishing rod traits available:
 
-1. Upper hand: Gives you a chance that the green area will be 2x bigger, making the fish an easy catch! This is especially useful for high rarity fish (epic, legendary) that move quicker.
+1. Upper hand: Gives you a chance that the green area will be 2x bigger, making the fish an easy catch! This is especially useful for high rarity fish (epic, legendary) that move quicker.  
+Upper hand proc also doubles the bullseye target size!
 
-2. Double catch: Gives you a chance that the fish you catch will be awarded twice (including the experience, consumable etc.)
+2. Double catch: Gives you a chance that the fish you catch will be awarded twice (including the experience, consumable and also the bullseye bonus)  
 
 3. Lucky: Gives you higher than normal chance for a high rarity fish. On lucky proc the server randomizes 2 fish and gives you the one that's more rare. A lucky fish **is not guaranteed** to be high rarity, it can still be a common!
 
