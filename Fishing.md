@@ -37,9 +37,9 @@ Upper hand proc also doubles the bullseye target size!
 3. Lucky: Gives you higher than normal chance for a high rarity fish. On lucky proc the server randomizes 2 fish and gives you the one that's more rare. A lucky fish **is not guaranteed** to be high rarity, it can still be a common!
 
 ### Consumable fish + buffs
-Certain EPIC rarity fish will appear in your inventory after you catch them.
+Certain EPIC rarity fish will appear in your inventory after you catch them. You can hover over them to preview the buff.
 
-![obraz](https://github.com/looperlands/looperlands/assets/37365074/a164c50c-97a0-4987-b431-bbc3f908df7f)
+![obraz](https://github.com/looperlands/looperlands/assets/37365074/c33a1bd8-1f44-4a25-a20a-46707b3061d1)
 
 When you click on a consumable fish you will eat it and gain one of the following buffs for 10 minutes:
 
@@ -53,6 +53,8 @@ The higher level the fish (lake), the bigger % the bonus will be!
 Certain fish is configured to give a certain type of buff, so for example Paradise Fish will always give more HP, and Bluegill will always give more damage.
 
 **Only one buff may be active at a time!** Consuming another fish when a buff is active will overwrite it with a new one.
+
+**You can eat multiples of the same fish to increase the duration, up to 60 minutes.**
 
 **The bonus is lost when you die, refresh the game or teleport to another world via a portal.**
 
