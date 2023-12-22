@@ -4,6 +4,11 @@ All contributors are expected to create a branch from main and frequently merge 
 made substantial changes. It is far better to merge once a day than once a month because your branch will get out of 
 sync with main and merge conflicts will arise. 
 
+The following is a useful configuration that will create a remote branch automatically for new branches:
+```
+git config --global push.autoSetupRemote true
+```
+
 ### 1) Creating a Branch
 
 Checkout main and pull to get the latest from main.
