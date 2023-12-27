@@ -48,6 +48,7 @@ The following (custom) properties are supported:
 * **item** (*string*, *optional*) - *An Item Id. Only if the player has picked up the item, the player is allowed to enter.*
 
 * **quest** (*string*, *optional*) - *A Quest Id. When this is set. A player can only enter the door after the quest is completed.*
+* **http_redirect** (*string*, *optional*) - *If http_redirect is set, the game will redirect to the set URL.*
 
 #### Door messages
 As a map-maker you can customise the messages that are displayed when a door is locked. The following custom properties control the displayed message when the player tries to enter a locked door.
@@ -56,7 +57,6 @@ As a map-maker you can customise the messages that are displayed when a door is 
 * **nft_message** (*string*, *optional*) - *If nft_message is set, that message will be displayed when a door is locked by a missing NFT.*
 * **item_message** (*string*, *optional*) - *If item_message is is set, that message will appear when a door is locked by a missing Item.*
 * **quest_message** (*string*, *optional*) - *If quest_message is set, that message will appear when a door is locked because a quest is not finished yet.*
-* **http_redirect** (*string*, *optional*) - *If http_redirect is set, the game will redirect to the set URL.*
 
 ## Triggers (Trigger areas)
 Triggers are area's that activate a trigger when one ore more players, enemies or npc's (characters) are standing in the area.
