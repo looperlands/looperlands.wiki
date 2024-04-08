@@ -1,4 +1,6 @@
 ## These instructions are written for Windows machines connecting to the LooperLands repository.
+Macs work too but the difference is you don't need WSL, or Ubuntu because Mac is already a Unix system.
+Note that Macs may need to increase their memory in Docker Desktop: https://docs.docker.com/desktop/settings/mac/#advanced
 
 ### Please ensure that all Windows updates have been performed prior to starting to prevent any strange issues from occurring. 
 
