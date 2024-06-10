@@ -130,7 +130,8 @@ Quests are based on events like killing a mob or picking up an item. For instanc
 * **startText** (*string|string[]*) - *The text the NPC says when a player picks up the quest. This can also be an array of texts.*
 * **endText** - *The text displayed to a player when a quest is completed. This is not implemented yet*
 * **questLogText** (*optional*) - *The text displayed to a player in the quest-log screen. If not defined, startText is used.*
-* **eventType** - *The type of event the quest should check for. Currently, it is either `KILL_MOB` or `LOOT_ITEM`.*
+* **eventType** - *The type of event the quest should check for. Currently, it is either `KILL_MOB` or `LOOT_ITEM`.* Note, the item must be labeled `collectable: true` in properties.js.
+
 * **npc** - *The NPC that gives the quest*
 * **target** - *The entity that the quest is tracking*
 * **amount** - *The amount of entity events.*
