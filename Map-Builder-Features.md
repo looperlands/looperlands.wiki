@@ -142,5 +142,13 @@ Quests are based on events like killing a mob or picking up an item. For instanc
 ### Defining a quest
 Each map can have its own `.js` file to define quests in code, although you can have one file for multiple maps. Just make sure to include it in `quests.js`. There is a comment that indicates where to add a new one.
 
+## Mini Map
+LooperLands supports a basic mini map. 
+
+1. Export a .png within Tiled of the .tmx file. Make sure to disable certain layers like the checkpoint or grid layer so it does not show up in the image before you do the export.
+2. Name the .png miniMap_<mapId>.png. For example, a map with the id of `main` map's would be `miniMap_main.png`
+3. Place the image file under `client\img\common\` and commit it.
+
+Please modify the .png if certain parts of the map need to be hidden.
 
 
