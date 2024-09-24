@@ -108,39 +108,6 @@ Checkpoints are areas that are stored to the player's profile after entering the
 The following properties are supported:
 * **Class** (*string*) - *When set to **'start'** the checkpoint is listed as starting point. Starting points are areas that are used when a player has no checkpoint saved yet.*
 
-## Quests
-Quests are based on events like killing a mob or picking up an item. For instance, the following quest requires the player to kill 100 rats:
-```
-    {
-        id: "KING_QUEST_1",
-        name: "The King's Kill Request",
-        startText: "The King has requested that you slay 100 rats.",
-        endText: "Thanks for killing the rats",
-        eventType: "KILL_MOB",
-        npc: Types.Entities.KING,
-        target: Types.Entities.RAT,
-        amount: 100,
-        level: 1,
-        medal: Types.Medals.RAT
-    }
-```
-
-* **id** - *The unique ID of the quest*
-* **name** - *The name of the quest displayed to the player*
-* **startText** (*string|string[]*) - *The text the NPC says when a player picks up the quest. This can also be an array of texts.*
-* **endText** - *The text displayed to a player when a quest is completed. This is not implemented yet*
-* **questLogText** (*optional*) - *The text displayed to a player in the quest-log screen. If not defined, startText is used.*
-* **eventType** - *The type of event the quest should check for. Currently, it is either `KILL_MOB` or `LOOT_ITEM`.* Note, the item must be labeled `collectable: true` in properties.js.
-
-* **npc** - *The NPC that gives the quest*
-* **target** - *The entity that the quest is tracking*
-* **amount** - *The amount of entity events.*
-* **level** - *The quest level to base the **5%** exp reward on.*
-* **medal** - *The medal to show on the quest-log.*
-* **requiredQuest** - *The required quest ID to pick this quest up.*
-
-### Defining a quest
-Each map can have its own `.js` file to define quests in code, although you can have one file for multiple maps. Just make sure to include it in `quests.js`. There is a comment that indicates where to add a new one.
 
 ## Mini Map
 LooperLands supports a basic mini map. 
