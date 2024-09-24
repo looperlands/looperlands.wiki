@@ -93,24 +93,12 @@ Each scene can have several custom properties that influence its behavior and ap
 - **Purpose**: A label for the scene, displayed in the status bar when the player enters the scene.
 - **Usage**:
   - Helps identify the scene within Tiled.
-  - Provides a short, descriptive name displayed to players, when no message is set.
+  - Provides a short, descriptive name displayed to players.
 
 **Example**:
 
 - `Name`: `"Ancient Library"`
 
-### Message
-
-- **Property**: `Message`
-- **Type**: String
-- **Purpose**: A longer message displayed in the status bar when the player enters the scene.
-- **Usage**:
-  - Can provide additional information or flavor text to the player.
-  - Used when `Name` is a short label but you want to display a more detailed message.
-
-**Example**:
-
-- `Message`: `"You have entered the mysterious Ancient Library. Dusty tomes line the walls."`
 
 ### Background Color (`bg`)
 
@@ -189,7 +177,6 @@ Each scene can have several custom properties that influence its behavior and ap
 
 2. **Set Scene Properties**:
    - `Name`: `"Cozy Cottage"`
-   - `Message`: `"You step into a warm, cozy cottage."`
    - `bg`: `"rgb(34 17 0)"` (a dark brown to simulate walls)
    - `dn_cycle`: `false` (lighting remains constant)
    - `darkness`: `0.2` (slightly dim to simulate indoor lighting)
@@ -243,6 +230,17 @@ Each scene can have several custom properties that influence its behavior and ap
 - **Changing Scene Properties**:
   - Use different `dn_cycle` and `darkness` settings to create contrast between scenes.
   - For example, moving from a bright outdoor scene to a dark cave.
+
+Lighting Up Dark Scenes
+
+	•	Enhancing Visibility:
+	•	In dark scenes (e.g., caves, night settings), you may want to add light sources.
+	•	Using the Lights and Shadows System:
+	•	To light up dark scenes and create dynamic lighting effects, refer to the [Lights and Shadows System Documentation](https://github.com/looperlands/looperlands/wiki/Map%E2%80%90Making---Camera-Control-and-Scene-Management/_edit#).
+	•	This system allows you to place light objects that illuminate areas, cast shadows, and enhance the atmosphere.
+	•	Implementation:
+	•	Add light objects in Tiled on the appropriate layer.
+	•	Configure their properties such as position, radius, and intensity.
 
 ---
 
