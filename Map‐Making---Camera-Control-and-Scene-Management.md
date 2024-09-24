@@ -69,19 +69,12 @@ To utilize scenes in your map, you'll need to set them up correctly in the Tiled
    - Click the **"Add layer" icon** and select **"Object Layer"**.
    - **Name the layer** `scenes` (case-sensitive).
 
-   ![Add Object Layer](images/add_object_layer.png)
-
-3. **Ensure the `scenes` layer is properly positioned**:
-   - The `scenes` layer should be **above** the tile layers in the layer stack to ensure it is recognized correctly.
-
 ### Defining Scene Areas
 
 1. **Select the `scenes` layer** in the Layers Panel.
 2. **Draw Scene Objects**:
    - Use the **Rectangle Tool** (or other shape tools) to draw areas representing your scenes.
    - Each scene should be a **separate object** on the `scenes` layer.
-
-   ![Draw Scene Objects](images/draw_scene_objects.png)
 
 3. **Set Properties for Each Scene**:
    - Click on a scene object to select it.
@@ -100,7 +93,7 @@ Each scene can have several custom properties that influence its behavior and ap
 - **Purpose**: A label for the scene, displayed in the status bar when the player enters the scene.
 - **Usage**:
   - Helps identify the scene within Tiled.
-  - Provides a short, descriptive name displayed to players.
+  - Provides a short, descriptive name displayed to players, when no message is set.
 
 **Example**:
 
@@ -126,11 +119,11 @@ Each scene can have several custom properties that influence its behavior and ap
 - **Purpose**: Defines the background color displayed when the scene is smaller than the camera's view.
 - **Usage**:
   - Ensures there are no empty spaces around small scenes.
-  - The color should be in RGB format: `"rgb(R, G, B)"` where R, G, B are integers between 0 and 255.
+  - The color should be in RGB format: `"rgb(R G B)"` where R, G, B are integers between 0 and 255.
 
 **Example**:
 
-- `bg`: `"rgb(12, 33, 55)"`
+- `bg`: `"rgb(12 33 55)"`
 
 ### Day/Night Cycle (`dn_cycle`)
 
@@ -197,9 +190,9 @@ Each scene can have several custom properties that influence its behavior and ap
 2. **Set Scene Properties**:
    - `Name`: `"Cozy Cottage"`
    - `Message`: `"You step into a warm, cozy cottage."`
-   - `bg`: `"rgb(34, 17, 0)"` (a dark brown to simulate walls)
+   - `bg`: `"rgb(34 17 0)"` (a dark brown to simulate walls)
    - `dn_cycle`: `false` (lighting remains constant)
-   - `darkness`: `0.8` (slightly dim to simulate indoor lighting)
+   - `darkness`: `0.2` (slightly dim to simulate indoor lighting)
 
 3. **Camera Behavior**:
    - The camera will not move beyond the cottage walls.
@@ -227,7 +220,6 @@ Each scene can have several custom properties that influence its behavior and ap
 - **Recommendations**:
   - Match the `bg` color to the dominant color of the scene's surroundings.
   - For indoor scenes, use darker shades to simulate walls or boundaries.
-  - For outdoor scenes with `dn_cycle` set to `false`, use a sky color.
 
 ---
 
@@ -241,11 +233,6 @@ Each scene can have several custom properties that influence its behavior and ap
 
 - **Naming Conventions**:
   - Use consistent naming to keep track of scenes.
-  - Prefix indoor scenes with `Indoor_` and outdoor scenes with `Outdoor_`.
-
-- **Organizing Scenes**:
-  - Consider grouping related scenes together in the map layout.
-  - Use Tiled's grouping features to keep the `scenes` layer organized.
 
 ### Transitions Between Scenes
 
@@ -256,39 +243,6 @@ Each scene can have several custom properties that influence its behavior and ap
 - **Changing Scene Properties**:
   - Use different `dn_cycle` and `darkness` settings to create contrast between scenes.
   - For example, moving from a bright outdoor scene to a dark cave.
-
----
-
-## Troubleshooting
-
-### Common Issues
-
-1. **Camera Not Constrained**:
-   - **Problem**: The camera moves beyond the scene boundaries.
-   - **Solution**:
-     - Ensure the `scenes` layer is correctly named and positioned above tile layers.
-     - Verify that the scene objects are properly drawn and encompass the desired area.
-
-2. **Scene Properties Not Applied**:
-   - **Problem**: Custom properties like `bg` or `dn_cycle` are not taking effect.
-   - **Solution**:
-     - Check for typos in property names (they are case-sensitive).
-     - Make sure property values are in the correct format.
-
-3. **Areas Outside Scene Are Visible**:
-   - **Problem**: Adjacent scenes or map areas are visible when they shouldn't be.
-   - **Solution**:
-     - Confirm that the `bg` property is set to fill empty spaces.
-     - Adjust the scene boundaries to fully cover the intended area.
-
-### Debugging Tips
-
-- **Use the Status Bar**:
-  - The `Name` and `Message` properties help verify when the player enters a scene.
-- **Test Scene Transitions**:
-  - Move between scenes in-game to observe camera behavior.
-- **Check Layer Order**:
-  - The order of layers in Tiled can affect how scenes are recognized.
 
 ---
 
@@ -303,12 +257,6 @@ By effectively utilizing scenes in Looperlands, map-makers can control the playe
 With these tools and techniques, you can create engaging environments that enrich the player's experience in Looperlands.
 
 ---
-
-## Additional Resources
-
-- **Looperlands Map-Making Community**: Join fellow map-makers to share tips and ask questions.
-- **Tiled Map Editor Documentation**: [Tiled Official Site](https://www.mapeditor.org/)
-- **Looperlands Game Documentation**: Refer to other sections for more information on quests, dialogues, and entities.
 
 *Happy map-making!*
 
