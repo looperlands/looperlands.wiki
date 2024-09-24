@@ -25,9 +25,7 @@ Welcome to the Looperlands Map-Making Guide on **Camera Control and Scene Manage
 - [Advanced Tips](#advanced-tips)
   - [Managing Multiple Scenes](#managing-multiple-scenes)
   - [Transitions Between Scenes](#transitions-between-scenes)
-- [Troubleshooting](#troubleshooting)
-  - [Common Issues](#common-issues)
-  - [Debugging Tips](#debugging-tips)
+  - [Lighting Up Dark Scenes](#lighting-up-dark-scenes)
 - [Conclusion](#conclusion)
 - [Additional Resources](#additional-resources)
 
