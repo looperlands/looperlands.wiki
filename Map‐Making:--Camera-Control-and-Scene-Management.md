@@ -27,8 +27,6 @@ Welcome to the Looperlands Map-Making Guide on **Camera Control and Scene Manage
   - [Transitions Between Scenes](#transitions-between-scenes)
   - [Lighting Up Dark Scenes](#lighting-up-dark-scenes)
 - [Conclusion](#conclusion)
-- [Additional Resources](#additional-resources)
-
 ---
 
 ## Introduction
