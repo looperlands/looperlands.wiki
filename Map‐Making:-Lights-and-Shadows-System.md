@@ -24,7 +24,6 @@ Welcome to the Looperlands Map-Making Guide on **Lights and Shadows**. This comp
   - [Common Issues](#common-issues)
   - [Debugging Tips](#debugging-tips)
 - [Conclusion](#conclusion)
-- [Additional Resources](#additional-resources)
 
 ---
 
