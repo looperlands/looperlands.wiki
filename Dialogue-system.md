@@ -1,5 +1,3 @@
-# Looperlands Dialogue System Documentation
-
 Welcome to the comprehensive guide for the **Looperlands Dialogue System**. This documentation is designed for map-makers who wish to create rich, interactive dialogues within their maps. By the end of this guide, you'll have a thorough understanding of how to craft complex conversations with NPCs, implement conditional branching, manage quests, handle item exchanges, and much more.
 
 ## Table of Contents
