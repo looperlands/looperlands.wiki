@@ -737,7 +737,6 @@ exports.dialogues = dialogues;
 - **Consistent Formatting**: Maintain consistent code formatting for readability.
 - **Comment Your Code**: Include comments to explain complex logic or conditions.
 - **Test Frequently**: Regularly test your dialogues in-game to catch errors early.
-- **Modular Dialogues**: Break large dialogues into smaller, manageable pieces or separate files.
 - **Plan Your Dialogue Flow**: Sketch out the dialogue structure and flow before coding.
 - **Handle All Paths**: Ensure that all possible player choices lead to a valid node or end the dialogue gracefully.
 - **Avoid Infinite Loops**: Be cautious with `goto` properties to prevent unintended infinite dialogue loops.
@@ -760,7 +759,7 @@ exports.dialogues = dialogues;
 2. **Validate JSON Structure**: Ensure all commas, brackets, and braces are correctly placed.
 3. **Simplify**: Temporarily remove conditions or actions to isolate the issue.
 4. **Consult Examples**: Refer back to working examples to compare syntax.
-5. **Ask for Help**: Reach out to the community if you're unable to resolve the issue.
+5. **Ask for Help**: Reach out on discord if you're unable to resolve the issue.
 
 ---
 
