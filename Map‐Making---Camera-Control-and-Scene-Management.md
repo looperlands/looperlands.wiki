@@ -66,7 +66,7 @@ To utilize scenes in your map, you'll need to set them up correctly in the Tiled
 1. **Open your map** in the Tiled Map Editor.
 2. **Add a new Object Layer**:
    - Click on the **Layers Panel**.
-   - Click the **"+" icon** and select **"Add Object Layer"**.
+   - Click the **"Add layer" icon** and select **"Object Layer"**.
    - **Name the layer** `scenes` (case-sensitive).
 
    ![Add Object Layer](images/add_object_layer.png)
