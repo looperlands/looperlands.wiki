@@ -231,16 +231,18 @@ Each scene can have several custom properties that influence its behavior and ap
   - Use different `dn_cycle` and `darkness` settings to create contrast between scenes.
   - For example, moving from a bright outdoor scene to a dark cave.
 
-Lighting Up Dark Scenes
 
-	•	Enhancing Visibility:
-	•	In dark scenes (e.g., caves, night settings), you may want to add light sources.
-	•	Using the Lights and Shadows System:
-	•	To light up dark scenes and create dynamic lighting effects, refer to the [Lights and Shadows System Documentation](https://github.com/looperlands/looperlands/wiki/Map%E2%80%90Making---Camera-Control-and-Scene-Management/_edit#).
-	•	This system allows you to place light objects that illuminate areas, cast shadows, and enhance the atmosphere.
-	•	Implementation:
-	•	Add light objects in Tiled on the appropriate layer.
-	•	Configure their properties such as position, radius, and intensity.
+
+### Lighting Up Dark Scenes
+
+- **Enhancing Visibility**:
+  - In dark scenes (e.g., caves, night settings), you may want to add light sources.
+- **Using the Lights and Shadows System**:
+  - To light up dark scenes and create dynamic lighting effects, refer to the [Lights and Shadows System Documentation](#).
+  - This system allows you to place light objects that illuminate areas, cast shadows, and enhance the atmosphere.
+- **Implementation**:
+  - Add light objects in Tiled on the appropriate layer.
+  - Configure their properties such as position, radius, and intensity.
 
 ---
 
