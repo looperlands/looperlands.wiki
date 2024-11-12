@@ -552,7 +552,7 @@ In both **NPC-level** and **node-level** dialogue definitions, the following pro
 - **`width`**: Sets the dialogue box width (e.g., `"fit-content"`, `"60%"`).
 - **`height`**: Sets the dialogue box height.
 - **`left`** and **`top`**: Positions the dialogue box on the screen.
-- **`background_image`**: Enables showing a custom avatar (e.g., "url('../img/3/JOHN_DOE.png')" ).
+- **`background_image`**: Enables showing a custom avatar (e.g., `"url('../img/3/JOHN_DOE.png')"`).
 - **`background_position`**: Adjusts the background position within the avatar element (e.g., `"center"` or `"-10px -20px"`).
 - **`background_size`**: Adjusts the background size within the avatar element (e.g., `"cover"`).
 
