@@ -32,6 +32,7 @@ Welcome to the comprehensive guide for the **Looperlands Dialogue System**. This
   - [Randomized Text Messages](#randomized-text-messages)
   - [Conditional Text and Goto](#conditional-text-and-goto)
   - [HTML Formatting in Text](#html-formatting-in-text)
+  - [Custom CSS Properties](#custom-css-properties)
 - [Registering Your Dialogue](#registering-your-dialogue)
   - [Creating the Dialogue File](#creating-the-dialogue-file)
   - [Updating the Registration File](#updating-the-registration-file)
@@ -111,6 +112,7 @@ exports.dialogue = dialogue;
 - **`npc`**: (*Required*) The NPC entity type that initiates the dialogue. Use `Types.Entities.NPC_TYPE` to specify the NPC.
 - **`name`**: (*Optional*) A string representing the NPC's name. Useful for display purposes.
 - **`start`**: (*Required*) The identifier (string) of the node where the dialogue begins.
+- **`custom_css`**: (*Optional*) Allows custom styling for the NPC's dialogue box. If defined, this applies to all dialogue nodes for this NPC unless overridden at the node level.
 - **`resume_conditions`**: (*Optional*) An array of conditions to determine where the dialogue should resume if re-initiated.
 - **`nodes`**: (*Required*) An object containing all the dialogue nodes.
 
@@ -125,6 +127,9 @@ Nodes are the core components of the dialogue system. Each node represents a poi
 ```javascript
 "nodes": {
   "node_identifier": {
+    "custom_css": {
+         "width": "69%"
+    },
     "text": "Dialogue text",
     "goto": "next_node_identifier",
     "options": [ /* ... */ ],
@@ -137,6 +142,7 @@ Nodes are the core components of the dialogue system. Each node represents a poi
 ```
 
 - **`node_identifier`**: A unique string identifier for the node.
+- **`custom_css`**: (*Optional*) An object defining custom styles for this specific node. Overrides any default `custom_css` defined at the NPC level. Only properties specified here will override NPC-level defaults; any unspecified properties will fall back to `custom_css` values defined at the NPC level, if available.
 - **`text`**: The message(s) displayed to the player.
 - **`goto`**: The identifier of the next node to navigate to after this one.
 - **`options`**: An array of choices presented to the player.
@@ -539,6 +545,50 @@ You can include basic HTML formatting in the `text` property. Use this feature c
 "text": "Welcome, <strong>hero</strong>!<br/>We have urgent news."
 ```
 
+### Custom CSS Properties
+
+In both **NPC-level** and **node-level** dialogue definitions, the following properties can be defined under `custom_css` to control the appearance of the dialogue box:
+
+- **`width`**: Sets the dialogue box width (e.g., `"fit-content"`, `"60%"`).
+- **`height`**: Sets the dialogue box height.
+- **`left`** and **`top`**: Positions the dialogue box on the screen.
+- **`background_image`**: Enables showing a custom avatar (e.g., "url('../img/3/JOHN_DOE.png')" ).
+- **`background_position`**: Adjusts the background position within the avatar element (e.g., `"center"` or `"-10px -20px"`).
+- **`background_size`**: Adjusts the background size within the avatar element (e.g., `"cover"`).
+
+### Example NPC-Level `custom_css`
+
+```javascript
+const dialogue = {
+  "npc": Types.Entities.NPC_TYPE,
+  "name": "NPC Name",
+  "start": "start_node",
+  "custom_css": {
+    "width": "fit-content",
+    "left": "50%",
+    "background_image": "url('../img/3/JOHN_DOE.png')",
+    "background_position": "-16px 0px"
+  },
+  "nodes": { /* ... */ }
+};
+```
+
+### Example Node-Level `custom_css`
+
+```javascript
+"nodes": {
+  "node_identifier": {
+    "text": "Welcome to this custom-styled node!",
+    "custom_css": {
+      "width": "69%"
+    },
+    "goto": "next_node_identifier"
+  }
+}
+```
+
+> **Note**: When `custom_css` is defined at both the NPC level and node level, the node-level settings override any overlapping properties in the NPC-level settings.
+
 ---
 
 ## Registering Your Dialogue
@@ -637,6 +687,12 @@ const dialogue = {
   "npc": Types.Entities.DIALOGUE_NPC,
   "name": "Elder Marcus",
   "start": "greeting",
+  "custom_css": {
+    "avatar": "url(../img/3/JOHN_DOE.png)",
+    "background_position": "-18px -28px",
+    "width": "fit-content",
+    "left": "50%"
+  },
   "resume_conditions": [
     {
       "conditions": [
@@ -673,6 +729,9 @@ const dialogue = {
       "goto": "thank_you"
     },
     "thank_you": {
+      "custom_css": {
+        "width": "69%"
+      },
       "text": "Thank you! Please return when you have collected the herbs.",
       "record_choice": "agreed_to_collect_herbs"
     },
